@@ -1,0 +1,5 @@
+{
+  "name": "Fluxo Static Website AI Generator",
+  "description": "A powerful AI-driven tool to generate, preview, and edit static websites from natural language prompts using Gemini.",
+  "requestFramePermissions": []
+}
